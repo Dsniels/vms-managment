@@ -1,0 +1,4 @@
+D:\Repositorios\vms-managment\obj\Debug\net10.0\managment.GeneratedMSBuildEditorConfig.editorconfig
+D:\Repositorios\vms-managment\obj\Debug\net10.0\managment.AssemblyInfoInputs.cache
+D:\Repositorios\vms-managment\obj\Debug\net10.0\managment.AssemblyInfo.cs
+D:\Repositorios\vms-managment\obj\Debug\net10.0\managment.csproj.CoreCompileInputs.cache
